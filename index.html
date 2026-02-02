@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Counter using HTML</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+      <div class="container-body">
+        <h1>Counter App</h1>
+
+        <div class="count-text">
+            Your Current Count is : <span id="count">0</span>
+        </div>
+
+        <div id="error" class="error">
+            Error : Cannot go below 0
+        </div>
+
+        <div class="buttons">
+            <button type="button" id="decrementBtn">Decrement</button>
+            <button type="button" id="incrementBtn">Increment</button>
+            <button type="button" id="clearBtn">Clear</button>
+        </div>
+        </div>
+    </div>
+
+    <script src="./app.js"> </script>
+</body>
+</html>
